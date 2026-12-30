@@ -17,3 +17,6 @@ Cargo.lock
 .idea/
 
 .session_token
+
+# AoC Input Files
+src/day*.txt
